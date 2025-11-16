@@ -74,7 +74,7 @@ export(
 From your project root:
 
 ```bash
-agent-playbook my_agents
+playbook my_agents
 ```
 
 This command will:

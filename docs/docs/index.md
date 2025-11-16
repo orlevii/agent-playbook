@@ -25,7 +25,7 @@ pip install agent-playbook
 # (See "Getting Started" for details)
 
 # Run the playground
-agent-playbook your_package
+playbook your_package
 ```
 
 Open http://localhost:8765 and start testing your agent!

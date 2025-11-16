@@ -5,7 +5,7 @@ Complete reference for the `agent-playbook` command-line interface.
 ## Basic Usage
 
 ```bash
-agent-playbook PACKAGE [OPTIONS]
+playbook PACKAGE [OPTIONS]
 ```
 
 ### Arguments
@@ -21,7 +21,7 @@ agent-playbook PACKAGE [OPTIONS]
 Specify the port for the web server.
 
 ```bash
-agent-playbook my_agents --port 8001
+playbook my_agents --port 8001
 ```
 
 **Default:** `8765`
@@ -31,7 +31,7 @@ agent-playbook my_agents --port 8001
 Specify the host/IP address to bind to.
 
 ```bash
-agent-playbook my_agents --host 127.0.0.1
+playbook my_agents --host 127.0.0.1
 ```
 
 **Default:** `127.0.0.1`
@@ -41,7 +41,7 @@ agent-playbook my_agents --host 127.0.0.1
 Enable hot reload when files change. Useful during development.
 
 ```bash
-agent-playbook my_agents --reload
+playbook my_agents --reload
 ```
 
 When `--reload` is enabled:
@@ -54,7 +54,7 @@ When `--reload` is enabled:
 Run in development mode with Vite dev server for frontend.
 
 ```bash
-agent-playbook my_agents --dev
+playbook my_agents --dev
 ```
 
 Use this when developing the Agent Playbook frontend itself, not for testing your agents.
@@ -64,7 +64,7 @@ Use this when developing the Agent Playbook frontend itself, not for testing you
 Set the number of worker processes for the ASGI server.
 
 ```bash
-agent-playbook my_agents --workers 4
+playbook my_agents --workers 4
 ```
 
 **Default:** `1`
@@ -76,7 +76,7 @@ agent-playbook my_agents --workers 4
 Set the root path for the API (useful when behind a reverse proxy).
 
 ```bash
-agent-playbook my_agents --root-path /agents
+playbook my_agents --root-path /agents
 ```
 
 This prefixes all API endpoints with `/agents/`, so the API becomes:
@@ -88,7 +88,7 @@ This prefixes all API endpoints with `/agents/`, so the API becomes:
 ### Development with Hot Reload
 
 ```bash
-agent-playbook my_agents --reload
+playbook my_agents --reload
 ```
 
 This enables:
@@ -100,7 +100,7 @@ This enables:
 ### Behind a Reverse Proxy
 
 ```bash
-agent-playbook my_agents --root-path /my-agents --host 0.0.0.0
+playbook my_agents --root-path /my-agents --host 0.0.0.0
 ```
 
 Then configure your proxy to forward requests to `/my-agents/*` to the server.
